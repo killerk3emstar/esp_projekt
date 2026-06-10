@@ -1,0 +1,18 @@
+# ---- ESP-IDF / build ----
+build/
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# ---- IDE / cache ----
+.cache/
+.vscode/.cache/
+*.pyc
+__pycache__/
+
+# ---- system ----
+.DS_Store
+
+# ---- SEKRETY: dane WiFi nie trafiaja do repo ----
+# Kazdy uzupelnia wlasny wifi_config.h na podstawie wifi_config.h.example
+wifi_config.h

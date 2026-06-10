@@ -1,0 +1,15 @@
+#pragma once
+// =============================================================
+//  SZABLON. Skopiuj ten plik jako "wifi_config.h" w tym samym
+//  katalogu i uzupelnij swoimi danymi. wifi_config.h jest w
+//  .gitignore - hasla NIE trafiaja do repozytorium.
+//
+//  Pilot laczy sie z TYM SAMYM hotspotem co autko TYLKO po to,
+//  by wylandowac na tym samym kanale WiFi (iPhone sam wybiera
+//  kanal, nie da sie go wymusic). MQTT na pilocie nie ma.
+//
+//  WAZNE: SSID/HASLO musza byc IDENTYCZNE jak w c6/main/wifi_config.h
+// =============================================================
+
+#define WIFI_SSID   "TWOJE_WIFI"
+#define WIFI_PASS   "TWOJE_HASLO"

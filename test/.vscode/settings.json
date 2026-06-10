@@ -1,0 +1,20 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.extensionActivationMode": "always",
+  "clangd.path": "/Users/bart/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/Users/bart/Dev/pk_s6/esp_projekt/test/build"
+  ],
+  "idf.currentSetup": "/Users/bart/esp/v5.5.2/esp-idf",
+  "idf.port": "/dev/tty.usbmodem2101",
+  "idf.flashType": "JTAG",
+  "idf.openOcdConfigs": [
+    "board/esp32c6-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c6",
+    "OPENOCD_USB_ADAPTER_LOCATION": "2-1"
+  }
+}

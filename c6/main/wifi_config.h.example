@@ -1,0 +1,18 @@
+#pragma once
+// =============================================================
+//  SZABLON. Skopiuj ten plik jako "wifi_config.h" w tym samym
+//  katalogu i uzupelnij swoimi danymi. wifi_config.h jest w
+//  .gitignore - hasla NIE trafiaja do repozytorium.
+//
+//  WAZNE - KANAL WIFI:
+//  ESP-NOW i polaczenie z AP musza dzialac na TYM SAMYM kanale.
+//  Pilot (zero) laczy sie z tym samym hotspotem, by trzymac ten
+//  sam kanal - SSID/HASLO musza byc identyczne po obu stronach.
+// =============================================================
+
+#define WIFI_SSID        "TWOJE_WIFI"      // nazwa sieci (2.4 GHz!)
+#define WIFI_PASS        "TWOJE_HASLO"     // haslo do sieci
+
+// Broker publiczny HiveMQ, MQTT bez TLS (port 1883).
+#define MQTT_BROKER_URI  "mqtt://broker.hivemq.com"
+#define MQTT_TOPIC       "PK/Auto"

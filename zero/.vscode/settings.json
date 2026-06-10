@@ -1,0 +1,19 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.extensionActivationMode": "always",
+  "clangd.path": "/Users/bart/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/Users/bart/Dev/pk_s6/esp_projekt/zero/build"
+  ],
+  "idf.currentSetup": "/Users/bart/esp/v5.5.2/esp-idf",
+  "idf.flashType": "UART",
+  "idf.port": "/dev/tty.usbmodem2101",
+  "idf.openOcdConfigs": [
+    "board/esp32c3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c3"
+  }
+}
